@@ -20,9 +20,7 @@ This project demonstrates how an AI assistant can reduce repetitive manual enqui
 - Understands different ways of asking the same question.
 - Uses a system prompt to provide SACCO-specific instructions and information.
 - Offers an interactive command-line interface.
-- Includes a test mode with multiple sample questions.
 - Handles common API errors, including connection, authentication, and rate-limit errors.
-- Keeps the Anthropic API key in an environment file rather than hardcoding it in the source code.
 
 ## Technology Stack
 
@@ -56,57 +54,22 @@ The assistant uses the following fictional information for demonstration purpose
 | Monthly membership contribution | KSh 500 |
 | Annual renewal fee | KSh 1,000 |
 
-**Important:** These are sample values, not verified SACCO records. The balance is not linked to an individual member's account. A production system must retrieve personal balances from an authorised SACCO database.
-
 ## Getting Started
 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/matatu-sacco-assistant.git
-cd matatu-sacco-assistant
+git clone https://github.com/davidotundo/sacco-agent-ai.git
+cd sacco-agent-ai
 ```
 
-Replace `YOUR-USERNAME` with your GitHub username.
-
-### 2. Create a virtual environment (recommended)
-
-```bash
-python -m venv venv
-```
-
-Activate it:
-
-**Windows:**
-```bash
-venv\Scripts\activate
-```
-
-**macOS/Linux:**
-```bash
-source venv/bin/activate
-```
-
-### 3. Install dependencies
+### 2. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-If you have not created `requirements.txt`, add:
-
-```text
-anthropic
-python-dotenv
-```
-
-Then run:
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Configure your Anthropic API key
+### 3. Configure your Anthropic API key
 
 Create a `.env` file in the project root:
 
@@ -115,8 +78,6 @@ ANTHROPIC_API_KEY=your_anthropic_api_key
 ```
 
 Replace the placeholder with your own API key.
-
-Do not commit your `.env` file or share your API key publicly.
 
 ## Usage
 
@@ -240,10 +201,6 @@ This project demonstrates practical use of:
 - Basic application testing.
 - AI-assisted customer support workflows.
 
-## Disclaimer
-
-This is an educational prototype. It uses fictional SACCO information and does not connect to real membership or financial records. Do not use it to make membership, payment, or account decisions without integrating and verifying an authorised source of SACCO data.
-
 ---
 
-**Built with Python and Anthropic Claude Haiku 4.5.**
+**Built by https://github.com/davidotundo with Python and Anthropic Claude Haiku 4.5.**
